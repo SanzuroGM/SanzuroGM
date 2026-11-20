@@ -69,18 +69,13 @@
 <a href="https://tryhackme.com/p/branchik07">
   <img src="https://tryhackme-badges.s3.amazonaws.com/branchik07.png" width="130" alt="TryHackMe Badge" />
 </a>
-<!-- Пример заглушки для OSCP, можно удалить, если его нет -->
-<a href="https://www.credly.com/your_link_here">
-  <img src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53d6b1177b0f/image.png" width="130" alt="OSCP Badge" />
-</a>
+
 
 </div>
 
 ### 📜 Ссылки на подтверждения
 <div align="center">
 
-- **[TryHackMe](https://tryhackme.com/p/branchik07)** — Профиль с выполненными лабораториями (branchik07)
-- **[OSCP](https://www.credly.com/your_link_here)** — Offensive Security Certified Professional *(замени ссылку, если получишь)*
-- **[Hack The Box](https://app.hackthebox.com/profile/YOUR_ID)** — Профиль с решенными машинами
+- временно не заполнено, лень
 
 </div>
