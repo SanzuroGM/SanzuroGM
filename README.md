@@ -2,12 +2,14 @@
 
 # Sanzuro
 
-**Кибербезопасность · Purple Team · Detection Engineering**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=8A2BE2&center=true&vCenter=true&width=560&lines=Purple+Team+%7C+Detection+Engineering;Offensive+Security+%2B+Defensive+Operations;Python+%7C+Linux+%7C+SIEM" alt="Purple Team" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1200&color=8A2BE2&center=true&vCenter=true&width=620&lines=Purple+Team+%7C+Detection+Engineering;Offensive+Security+%2B+Defensive+Operations;Python+%7C+Linux+%2C+SIEM" alt="Purple Team" />
 
 ![Purple Team](https://img.shields.io/badge/Purple_Team-Security-4B0082?style=for-the-badge&labelColor=1A1026)
-![Profile views](https://komarev.com/ghpvc/?username=SanzuroGM&style=for-the-badge&color=4B0082&label=PROFILE+VIEWS)
+![Detection Engineering](https://img.shields.io/badge/Detection-Engineering-5B2C8D?style=for-the-badge)
+![Offensive](https://img.shields.io/badge/Offensive-Security-4B0082?style=for-the-badge)
+
+[![Writeups](https://img.shields.io/badge/Репозиторий_отчётов-writeup--repo-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SanzuroGM/writeup-repo)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-branchik07-5B2C8D?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/branchik07)
 
 </div>
 
@@ -15,12 +17,16 @@
 
 ## О себе
 
-Занимаюсь кибербезопасностью с фокусом на **Purple Team**: совмещаю наступательные техники с построением детектирования и защитой инфраструктуры. Практикуюсь в пентесте и параллельно разбираю, как атаки выглядят в логах, как на них реагировать и как настраивать правила детекта.
+Начинающий специалист по информационной безопасности, работаю в логике **Purple Team**: атакующие техники отрабатываю на легальных учебных стендах, а затем разбираю, как эти же действия выглядят в журналах и какими правилами их ловить. Это не два отдельных увлечения, а один процесс - понять атаку с обеих сторон.
 
-- Провожу тестирование на проникновение в лабораторных и учебных средах (Web, Network, Infrastructure).
-- Разбираю цепочки атак по **MITRE ATT&CK** и перевожу их в детекты и правила SIEM.
-- Пишу скрипты автоматизации на Python и Bash: парсинг, интеграции с API, вспомогательные утилиты.
-- Настраиваю и администрирую Linux-серверы, Docker-окружения, VPN и базовый мониторинг.
+Ищу позицию уровня Junior: пентест, SOC L1, аналитик ИБ. Готов к стажировке.
+
+## Что уже есть
+
+- **Репозиторий отчётов по решённым машинам.** Каждое прохождение оформлено как документ: титульный лист, содержание, исходные данные, методика по этапам, результаты, выводы, рекомендации по устранению, оформление по ГОСТ 7.32 и ГОСТ 2.105.
+- **Работа с Linux на уровне администратора.** Развёртывание стендов, Docker, настройка сервисов, разбор конфигураций. Ubuntu и Debian - основные системы, на них же построена практика.
+- **Автоматизация на Python и Bash.** Парсеры, обёртки над API, вспомогательные скрипты для разбора вывода инструментов.
+- **Разбор техник по MITRE ATT&CK.** Для каждой машины фиксирую, какими техниками получен доступ, и соотношу их с матрицей и с тем, что остаётся в логах.
 
 ## 🛠 Стек и инструменты
 
@@ -32,11 +38,9 @@
 ![Docker](https://img.shields.io/badge/Docker-5B2C8D?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-4B0082?style=for-the-badge&logo=git&logoColor=white)
 
-![Wireshark](https://img.shields.io/badge/Wireshark-5B2C8D?style=for-the-badge&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-4B0082?style=for-the-badge&logo=burpsuite&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-5B2C8D?style=for-the-badge)
-![Splunk](https://img.shields.io/badge/Splunk-4B0082?style=for-the-badge&logo=splunk&logoColor=white)
-![Elastic](https://img.shields.io/badge/ELK-5B2C8D?style=for-the-badge&logo=elastic&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-4B0082?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-5B2C8D?style=for-the-badge&logo=wireshark&logoColor=white)
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-4B0082?style=for-the-badge)
 
 </div>
@@ -44,32 +48,52 @@
 ## 🎯 Направления работы
 
 ### Offensive Security
-- Web Application Pentesting: OWASP Top 10, ручное и автоматизированное тестирование.
-- Network Pentesting: разведка, сканирование, эксплуатация учебных стендов.
-- OSINT и сбор информации об инфраструктуре.
-- Инструменты: Nmap, Burp Suite, Metasploit, Hashcat, Wireshark.
+- Web: ручной поиск уязвимостей по OWASP Top 10, работа с Burp Suite, разбор конфигураций веб-серверов.
+- Сеть: разведка и сканирование (nmap, rustscan), анализ трафика в Wireshark.
+- Linux: повышение привилегий, разбор sudo-политик, GTFOBins, поиск ошибок конфигурации.
+- Инструменты: Nmap, Burp Suite, dirsearch, gobuster, ffuf, netcat, sqlmap, hashcat.
 
 ### Defensive / Detection
-- Разбор атакующих техник и их отражений в логах (Windows/Linux, сетевой трафик).
-- Написание правил детекта и корреляции под SIEM (Splunk, ELK).
-- Threat hunting по матрице MITRE ATT&CK.
-- Базовые процессы Incident Response: триаж, сбор артефактов, разбор инцидента.
+- Соотнесение атакующих действий с записями журналов Linux и Windows.
+- Написание правил корреляции для SIEM (Splunk, ELK) - в учебных стендах, не в промышленной эксплуатации.
+- Разбор цепочек атак по матрице MITRE ATT&CK.
+- Базовый триаж и разбор инцидента: сбор артефактов, восстановление хронологии.
 
 ### Engineering / Automation
-- Python: скрипты автоматизации, парсеры, интеграции с API.
+- Python: парсеры, интеграции с API, вспомогательные утилиты.
 - Bash: автоматизация администрирования Linux.
 - Docker: развёртывание изолированных лабораторных стендов.
 
-## 📌 Проекты
+## 📌 Репозиторий отчётов
 
-> Раздел в процессе наполнения. Здесь появятся pet-проекты и лабораторные работы — по одному пункту на проект с кратким описанием и ссылкой на репозиторий.
+**[github.com/SanzuroGM/writeup-repo](https://github.com/SanzuroGM/writeup-repo)**
 
-<!--
-Шаблон для будущих проектов:
-- **Название** — что делает, какой стек, чему научился. [Репозиторий](ссылка)
--->
+Репозиторий ведётся как отчётная документация, а не как подборка скриншотов.
 
-## 🎓 Сертификаты и обучение
+- строгая структура отчёта: общие сведения, термины, исходные данные, инструментарий, методика по этапам, результаты, выводы, рекомендации, источники, лист регистрации изменений;
+- каждому документу присвоено обозначение по схеме `WRITEUP-<ПЛАТФОРМА>-<ОС>-<МАШИНА>-<ГОД>-<НОМЕР>`;
+- скриншоты встроены в PDF по ходу текста, рядом с описываемым действием, без выносных приложений;
+- выявленные недостатки защиты сопоставлены с CWE и OWASP, для каждого приведена оценка критичности и рекомендации по устранению.
+
+> **Wgel CTF, TryHackMe (Easy).** Доступ к скрытому каталогу, чтение приватного SSH-ключа, повышение привилегий через `wget` в sudo-политике. Со стороны защиты: закрытие каталогов с ключами, ограничение sudo разрешёнными аргументами, контроль загрузок на уровне прокси.
+> [Открыть отчёт](https://github.com/SanzuroGM/writeup-repo/blob/main/tryhackme/easy/WGEL%20CTF/WriteUpWGELCTF.pdf)
+
+## 📈 Прогресс и планы
+
+| Платформа | Уровень | Статус |
+| --- | --- | --- |
+| TryHackMe | Beginner, Easy | Прохожу комнаты, каждая оформляется отчётом |
+| TryHackMe | Intermediate, Medium | В работе |
+| HackTheBox | Starting Point | Начал, отчёты появятся в репозитории |
+
+Ближайшие шаги:
+
+1. Пройти блок Medium-комнат и закрыть пробелы в web-эксплуатации: SQL-инъекции, десериализация, SSRF.
+2. Собрать домашний стенд для детектирования: Windows и Linux с логированием в ELK, набор правил под техники ATT&CK, проверка на учебных атаках.
+3. Закрыть два-три pet-проекта на Python с открытым кодом: парсер логов, обёртка над API сканера, генератор отчётов.
+4. Сертификация: eJPT как базовая по пентесту, далее в сторону Blue Team (BTL1 или аналог).
+
+## 🎓 Обучение
 
 <div align="center">
 
@@ -79,15 +103,21 @@
 
 </div>
 
-- TryHackMe — практические лаборатории по offensive и defensive security.
-- Планирую: сертификации по Blue Team / Detection Engineering и профильные курсы по SIEM.
+- TryHackMe - практические комнаты по offensive и defensive-тематике.
+- PortSwigger Web Security Academy - веб-уязвимости, лаборатории по OWASP Top 10.
+- Документация и справочники: man-страницы, GTFOBins, HackTricks, матрица MITRE ATT&CK.
 
 ## 📬 Контакты
 
 <div align="center">
 
-[![Telegram](https://img.shields.io/badge/Telegram-4B0082?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/YOUR_USERNAME)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-branchik07-5B2C8D?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/branchik07)
-[![Email](https://img.shields.io/badge/Email-4B0082?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
+[![Telegram](https://img.shields.io/badge/Telegram-Meanwhili-4B0082?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Meanwhili)
+[![GitHub](https://img.shields.io/badge/GitHub-SanzuroGM-5B2C8D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SanzuroGM)
+[![Email](https://img.shields.io/badge/Email-branchik07%40gmail.com-4B0082?style=for-the-badge&logo=gmail&logoColor=white)](mailto:branchik07@gmail.com)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-branchik07-4B0082?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/branchik07)
 
 </div>
+
+---
+
+<sub>Все работы выполнены в легальных учебных средах и опубликованы в образовательных целях. Описанные техники не применялись и не должны применяться к системам без письменного разрешения владельца.</sub>
