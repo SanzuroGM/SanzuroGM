@@ -1,81 +1,93 @@
 <div align="center">
 
-# 🩸 Sanzuro
+# Sanzuro
 
-**Разработка защищенных инфраструктур, аудит безопасности и Red Team инструментарий**
+**Кибербезопасность · Purple Team · Detection Engineering**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=900&color=FF3333&center=true&vCenter=true&width=540&lines=Cybersecurity+Specialist;Offensive+Security+%7C+Red+Team;Python+%7C+Linux+%7C+Networking" alt="Анимированная строка о кибербезопасности" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=8A2BE2&center=true&vCenter=true&width=560&lines=Purple+Team+%7C+Detection+Engineering;Offensive+Security+%2B+Defensive+Operations;Python+%7C+Linux+%7C+SIEM" alt="Purple Team" />
 
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Specialist-8B0000?style=for-the-badge&labelColor=190505)
-![Profile views](https://komarev.com/ghpvc/?username=SanzuroGM&style=for-the-badge&color=8B0000&label=PROFILE+VIEWS)
-
-</div>
-
-<div align="center">
-  <img src="https://media1.tenor.com/m/eLFWKDvHx4QAAAAd/anime.gif" width="100%" alt="Аниме GIF — разделитель 1" />
-</div>
-
-<h2 align="center">🩸 Стек и Инструменты</h2>
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-8B0000?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-A00000?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-B22222?style=for-the-badge&logo=linux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-7F1D1D?style=for-the-badge&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-5C0A0A?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-C1121F?style=for-the-badge&logo=docker&logoColor=white)
+![Purple Team](https://img.shields.io/badge/Purple_Team-Security-4B0082?style=for-the-badge&labelColor=1A1026)
+![Profile views](https://komarev.com/ghpvc/?username=SanzuroGM&style=for-the-badge&color=4B0082&label=PROFILE+VIEWS)
 
 </div>
 
 ---
 
-## 🔥 Чем занимаюсь
+## О себе
 
-- 🛡️ **Аудит безопасности** — провожу тестирование на проникновение (Web, Network, Infrastructure), ищу уязвимости и помогаю их закрывать.
-- 🐍 **Разработка инструментов** — пишу скрипты автоматизации для Red Team (парсеры, эксплойты, кастомные утилиты на Python).
-- 🐧 **Инфраструктура** — настраиваю защищенные серверы, VPN, мониторинг (SIEM) и анализирую сетевой трафик.
+Занимаюсь кибербезопасностью с фокусом на **Purple Team**: совмещаю наступательные техники с построением детектирования и защитой инфраструктуры. Практикуюсь в пентесте и параллельно разбираю, как атаки выглядят в логах, как на них реагировать и как настраивать правила детекта.
 
-## ⚙️ Навыки и направления
+- Провожу тестирование на проникновение в лабораторных и учебных средах (Web, Network, Infrastructure).
+- Разбираю цепочки атак по **MITRE ATT&CK** и перевожу их в детекты и правила SIEM.
+- Пишу скрипты автоматизации на Python и Bash: парсинг, интеграции с API, вспомогательные утилиты.
+- Настраиваю и администрирую Linux-серверы, Docker-окружения, VPN и базовый мониторинг.
 
-- 🎯 **Offensive Security:** Web Application Pentesting, Network Pentesting, OSINT, Social Engineering.
-- 💻 **Инструменты:** Nmap, Metasploit, Burp Suite, Wireshark, Hashcat, Docker.
-- 🐍 **Код и автоматизация:** Python (backend, скрипты), Bash, парсинг и интеграции с API.
+## 🛠 Стек и инструменты
 
 <div align="center">
-  <img src="https://media1.tenor.com/m/9TzCaltizuwAAAAC/muzan-demon-slayer.gif" width="100%" alt="Музан из Demon Slayer — разделитель 2" />
+
+![Python](https://img.shields.io/badge/Python-4B0082?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-5B2C8D?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-4B0082?style=for-the-badge&logo=linux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-5B2C8D?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-4B0082?style=for-the-badge&logo=git&logoColor=white)
+
+![Wireshark](https://img.shields.io/badge/Wireshark-5B2C8D?style=for-the-badge&logo=wireshark&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-4B0082?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-5B2C8D?style=for-the-badge)
+![Splunk](https://img.shields.io/badge/Splunk-4B0082?style=for-the-badge&logo=splunk&logoColor=white)
+![Elastic](https://img.shields.io/badge/ELK-5B2C8D?style=for-the-badge&logo=elastic&logoColor=white)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-4B0082?style=for-the-badge)
+
 </div>
 
-<h2 align="center">📬 Контакты</h2>
+## 🎯 Направления работы
+
+### Offensive Security
+- Web Application Pentesting: OWASP Top 10, ручное и автоматизированное тестирование.
+- Network Pentesting: разведка, сканирование, эксплуатация учебных стендов.
+- OSINT и сбор информации об инфраструктуре.
+- Инструменты: Nmap, Burp Suite, Metasploit, Hashcat, Wireshark.
+
+### Defensive / Detection
+- Разбор атакующих техник и их отражений в логах (Windows/Linux, сетевой трафик).
+- Написание правил детекта и корреляции под SIEM (Splunk, ELK).
+- Threat hunting по матрице MITRE ATT&CK.
+- Базовые процессы Incident Response: триаж, сбор артефактов, разбор инцидента.
+
+### Engineering / Automation
+- Python: скрипты автоматизации, парсеры, интеграции с API.
+- Bash: автоматизация администрирования Linux.
+- Docker: развёртывание изолированных лабораторных стендов.
+
+## 📌 Проекты
+
+> Раздел в процессе наполнения. Здесь появятся pet-проекты и лабораторные работы — по одному пункту на проект с кратким описанием и ссылкой на репозиторий.
+
+<!--
+Шаблон для будущих проектов:
+- **Название** — что делает, какой стек, чему научился. [Репозиторий](ссылка)
+-->
+
+## 🎓 Сертификаты и обучение
 
 <div align="center">
 
-[![Discord](https://img.shields.io/badge/Discord-8B0000?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/YOUR_LINK)
-[![Telegram](https://img.shields.io/badge/Telegram-B22222?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/YOUR_USERNAME)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Branchik07-5C0A0A?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/branchik07)
-
-</div>
-
-<div align="center">
-  <img src="https://media1.tenor.com/m/kPfcBXbuoMEAAAAd/muzan-demon-slayer.gif" width="100%" alt="Музан из Demon Slayer — разделитель 3" />
-</div>
-
-<h2 align="center">🩸 Сертификаты и Достижения</h2>
-
-### 🏅 Визуальные бейджи (Фото)
-<div align="center">
-
-<!-- Замени ссылки на картинки (src) на реальные фото твоих сертификатов с Credly -->
 <a href="https://tryhackme.com/p/branchik07">
   <img src="https://tryhackme-badges.s3.amazonaws.com/branchik07.png" width="130" alt="TryHackMe Badge" />
 </a>
 
-
 </div>
 
-### 📜 Ссылки на подтверждения
+- TryHackMe — практические лаборатории по offensive и defensive security.
+- Планирую: сертификации по Blue Team / Detection Engineering и профильные курсы по SIEM.
+
+## 📬 Контакты
+
 <div align="center">
 
-- временно не заполнено, лень
+[![Telegram](https://img.shields.io/badge/Telegram-4B0082?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/YOUR_USERNAME)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-branchik07-5B2C8D?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/branchik07)
+[![Email](https://img.shields.io/badge/Email-4B0082?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
 
 </div>
