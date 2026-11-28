@@ -24,7 +24,7 @@
 ## Что уже есть
 
 - **Репозиторий отчётов по решённым машинам.** Каждое прохождение оформлено как документ: титульный лист, содержание, исходные данные, методика по этапам, результаты, выводы, рекомендации по устранению, оформление по ГОСТ 7.32 и ГОСТ 2.105.
-- **Работа с Linux на уровне администратора.** Развёртывание стендов, Docker, настройка сервисов, разбор конфигураций. Ubuntu и Debian - основные системы, на них же построена практика.
+- **Linux как основная рабочая система.** CachyOS (Arch) для повседневной работы, Kali для тестирования: развёртывание стендов, Docker, настройка сервисов, разбор конфигураций.
 - **Автоматизация на Python и Bash.** Парсеры, обёртки над API, вспомогательные скрипты для разбора вывода инструментов.
 - **Разбор техник по MITRE ATT&CK.** Для каждой машины фиксирую, какими техниками получен доступ, и соотношу их с матрицей и с тем, что остаётся в логах.
 
@@ -35,6 +35,8 @@
 ![Python](https://img.shields.io/badge/Python-4B0082?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-5B2C8D?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-4B0082?style=for-the-badge&logo=linux&logoColor=white)
+![Arch](https://img.shields.io/badge/CachyOS-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
+![Kali](https://img.shields.io/badge/Kali-5B2C8D?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-5B2C8D?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-4B0082?style=for-the-badge&logo=git&logoColor=white)
 
@@ -50,7 +52,7 @@
 ### Offensive Security
 - Web: ручной поиск уязвимостей по OWASP Top 10, работа с Burp Suite, разбор конфигураций веб-серверов.
 - Сеть: разведка и сканирование (nmap, rustscan), анализ трафика в Wireshark.
-- Linux: повышение привилегий, разбор sudo-политик, GTFOBins, поиск ошибок конфигурации.
+- Linux (CachyOS, Kali): повышение привилегий, разбор sudo-политик, GTFOBins, поиск ошибок конфигурации.
 - Инструменты: Nmap, Burp Suite, dirsearch, gobuster, ffuf, netcat, sqlmap, hashcat.
 
 ### Defensive / Detection
@@ -99,8 +101,17 @@
 <div align="center">
 
 <a href="https://tryhackme.com/p/branchik07">
-  <img src="https://tryhackme-badges.s3.amazonaws.com/branchik07.png" width="130" alt="TryHackMe Badge" />
+  <img src="https://tryhackme-badges.s3.amazonaws.com/branchik07.png" width="140" alt="TryHackMe - профиль branchik07" />
 </a>
+
+<!--
+Значки отдельных достижений: путь к картинке берите на странице бейджа,
+кнопка Share -> Copy image address. Шаблон:
+
+<a href="ССЫЛКА_НА_БЕЙДЖ">
+  <img src="ССЫЛКА_НА_КАРТИНКУ" width="100" alt="Название достижения" />
+</a>
+-->
 
 </div>
 
