@@ -98,26 +98,23 @@
 
 ## 🎓 Обучение
 
-<div align="center">
-
-<a href="https://tryhackme.com/p/branchik07">
-  <img src="https://tryhackme-badges.s3.amazonaws.com/branchik07.png" width="140" alt="TryHackMe - профиль branchik07" />
-</a>
-
-<!--
-Значки отдельных достижений: путь к картинке берите на странице бейджа,
-кнопка Share -> Copy image address. Шаблон:
-
-<a href="ССЫЛКА_НА_БЕЙДЖ">
-  <img src="ССЫЛКА_НА_КАРТИНКУ" width="100" alt="Название достижения" />
-</a>
--->
-
-</div>
-
-- TryHackMe - практические комнаты по offensive и defensive-тематике.
+- TryHackMe - практические комнаты по offensive и defensive-тематике. Профиль: [branchik07](https://tryhackme.com/p/branchik07).
 - PortSwigger Web Security Academy - веб-уязвимости, лаборатории по OWASP Top 10.
 - Документация и справочники: man-страницы, GTFOBins, HackTricks, матрица MITRE ATT&CK.
+
+<table>
+  <tr>
+    <td width="90" align="center" valign="middle">
+      <a href="https://tryhackme.com/p/branchik07">
+        <img src="https://assets.tryhackme.com/img/badges/streak3.png" width="70" alt="TryHackMe: 3-дневная серия" />
+      </a>
+    </td>
+    <td valign="middle">
+      <b>3-дневная серия занятий</b><br>
+      <sub>TryHackMe. Первое достижение, с него начат учёт прогресса в профиле.</sub>
+    </td>
+  </tr>
+</table>
 
 ## 📬 Контакты
 
