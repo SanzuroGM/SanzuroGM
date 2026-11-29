@@ -123,14 +123,24 @@
 
 <table>
   <tr>
-    <td width="90" align="center" valign="middle">
+    <td width="86" align="center" valign="middle">
       <a href="https://tryhackme.com/p/branchik07">
-        <img src="https://assets.tryhackme.com/img/badges/streak3.png" width="70" alt="TryHackMe: 3-дневная серия" />
+        <img src="https://assets.tryhackme.com/img/badges/streak3.png" width="62" alt="TryHackMe: 3-дневная серия" />
+      </a>
+    </td>
+    <td width="86" align="center" valign="middle">
+      <a href="https://tryhackme.com/branchik07/badges/mr-robot">
+        <img src="https://assets.tryhackme.com/img/badges/mrrobot.png" width="62" alt="TryHackMe: комната Mr Robot" />
+      </a>
+    </td>
+    <td width="86" align="center" valign="middle">
+      <a href="https://tryhackme.com/branchik07/badges/soc-sim-first-alert-closed">
+        <img src="https://assets.tryhackme.com/img/badges/soc-sim-first-alert-closed.png" width="62" alt="TryHackMe: первый закрытый алерт SOC" />
       </a>
     </td>
     <td valign="middle">
-      <b>3-дневная серия занятий</b><br>
-      <sub>TryHackMe. Первое достижение, с него начат учёт прогресса в профиле.</sub>
+      <b>Достижения TryHackMe</b><br>
+      <sub>3-дневная серия занятий; комната Mr Robot; первый закрытый алерт в симуляторе SOC.</sub>
     </td>
   </tr>
 </table>
